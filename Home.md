@@ -1,4 +1,29 @@
-Jael is a simple, yet powerful, server-side HTML templating engine for Dart.
+**Jael** is a simple, yet powerful, server-side HTML templating engine for Dart.
+Although it can be used in any application, it comes with first-class support for the
+[Angel](https://angel-dart.github.io) framework.
+
+```html
+<!-- layout.jl -->
+<html>
+    <head>
+        <title>{{title}} - My App</title>
+    </head>
+    <body>
+        <block name="content"></block>
+        <div class="footer">
+          <!-- Footer content... -->
+        </div>
+    </body>
+</html>
+
+<!-- hello.jl -->
+<extend src="layout.jl">
+  <block name="content">
+    Hello, Jael!
+  </block>
+</extend>
+```
+
 The typical flow of a full-stack Dart application is to develop two separate apps:
   * The server
   * The client, an entire SPA
@@ -16,4 +41,3 @@ Jael can easily be used in any application with the following two packages:
 However, [Angel](https://angel-dart.github.io) users only need install `package:angel_jael` to include
 templating in their server-side applications. One of Angel's goals is to make Web development faster, and having
 a tool like Jail at its disposal only brings that goal even closer to fruition.
-
