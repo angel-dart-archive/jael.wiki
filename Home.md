@@ -6,7 +6,7 @@ Although it can be used in any application, it comes with first-class support fo
 <!-- layout.jl -->
 <html>
     <head>
-        <title>{{title}} - My App</title>
+        <title>{{ title }} - My App</title>
     </head>
     <body>
         <block name="content"></block>
@@ -19,7 +19,8 @@ Although it can be used in any application, it comes with first-class support fo
 <!-- hello.jl -->
 <extend src="layout.jl">
   <block name="content">
-    Hello, Jael!
+    <img src=user.avatar ?? "http://example.com/img/default-avatar">
+    Hello, {{ user.name }}!
   </block>
 </extend>
 ```
