@@ -40,6 +40,12 @@ Values are handled as such:
 * Iterables: Joined by a space, like `class` attributes.
 * Anything else: `toString()` is invoked.
 
+In case the name of your attribute is not a valid Dart identifier, you can wrap it with quotes, and it will still be processed as per normal:
+
+```html
+<button "(click)"="myEventHandler($event)" />
+```
+
 These will also be HTML escaped; however, you can replace `=` with `!=` to print unescaped text:
 
 ```html
