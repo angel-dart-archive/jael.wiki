@@ -40,4 +40,8 @@ Values are handled as such:
 * Iterables: Joined by a space, like `class` attributes.
 * Anything else: `toString()` is invoked.
 
-These will also be HTML escaped; however, there is no way to disable the escaping.
+These will also be HTML escaped; however, you can replace `=` with `!=` to print unescaped text:
+
+```html
+<img src!="<SCARY XSS STRING BEWARE!!!>" />
+```
