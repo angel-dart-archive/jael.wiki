@@ -9,5 +9,28 @@ var one = 1, two = 2, three = null;
 Becomes this Jael:
 
 ```html
-<declare one=1 two=2 three />
+<declare one=1 two=2 three>
+ // Scoped content...
+</declare>
+```
+
+Another example (this is actually the test for `declare` functionality):
+
+```html
+<div>
+ <declare one=1 two=2 three=3>
+   <ul>
+    <li>{{one}}</li>
+    <li>{{two}}</li>
+    <li>{{three}}</li>
+   </ul>
+   <ul>
+    <declare three=4>
+      <li>{{one}}</li>
+      <li>{{two}}</li>
+      <li>{{three}}</li>
+    </declare>
+   </ul>
+ </declare>
+</div>
 ```
