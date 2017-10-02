@@ -11,7 +11,7 @@ This set-up:
 
 <!-- todo_list.jl -->
 <div class="list">
-  <div for-each=todos as="todos">
+  <div for-each=todos as="todo">
     <include src="components/todo.jl" />
   </div>
 </div>
