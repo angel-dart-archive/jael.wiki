@@ -21,10 +21,12 @@ Will be renderered as:
 
 ```html
 <div class="list">
-  <div for-each=todos as="todos">
+  <div>
     <div class="list-item">
       <div class="title">Clean your room</div>
     </div>
+  </div>
+  <div>
     <div class="list-item">
       <div class="title">Do the dishes</div>
     </div>
