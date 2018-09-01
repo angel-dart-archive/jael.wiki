@@ -1,5 +1,5 @@
 # DOCS HAVE BEEN MOVED
-Find information about Jael in the [Angel framework wiki](https://angel-dart.gitbook.io/angel/front-end/jael-template-engine)!
+Find information about Jael in the [Angel framework wiki](https://angel-dart.gitbook.io/angel/front-end/jael)!
 
 **Jael** is a simple, yet powerful, server-side HTML templating engine for Dart.
 Although it can be used in any application, it comes with first-class support for the
